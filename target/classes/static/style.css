@@ -250,7 +250,18 @@ input:focus {
 .badge-warning { background: rgba(245, 158, 11, 0.2); color: #f59e0b; }
 .badge-danger { background: rgba(239, 68, 68, 0.2); color: #ef4444; }
 
-.hidden { display: none; }
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(4px);
+}
+
+.hidden { display: none !important; }
 
 /* Animations */
 @keyframes fadeIn {
